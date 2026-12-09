@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" role="img" aria-label="Immediate rewards and discounted return within one episode">
+  <rect width="900" height="430" fill="#ffffff"/>
+  <defs>
+    <marker id="arrowGray2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+
+  <text x="60" y="45" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#1f2937">One Episode</text>
+
+  <!-- Immediate rewards -->
+  <g font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600" fill="#b45309" text-anchor="middle">
+    <rect x="93" y="70" width="74" height="40" rx="10" fill="#fff4e5" stroke="#f98800" stroke-width="1.5"/>
+    <text x="130" y="96">r<tspan baseline-shift="sub" font-size="12">t</tspan></text>
+    <rect x="233" y="70" width="74" height="40" rx="10" fill="#fff4e5" stroke="#f98800" stroke-width="1.5"/>
+    <text x="270" y="96">r<tspan baseline-shift="sub" font-size="12">t+1</tspan></text>
+    <rect x="373" y="70" width="74" height="40" rx="10" fill="#fff4e5" stroke="#f98800" stroke-width="1.5"/>
+    <text x="410" y="96">r<tspan baseline-shift="sub" font-size="12">t+2</tspan></text>
+    <rect x="513" y="70" width="74" height="40" rx="10" fill="#fff4e5" stroke="#f98800" stroke-width="1.5"/>
+    <text x="550" y="96">r<tspan baseline-shift="sub" font-size="12">t+3</tspan></text>
+    <rect x="653" y="70" width="74" height="40" rx="10" fill="#fff4e5" stroke="#f98800" stroke-width="1.5"/>
+    <text x="690" y="96">r<tspan baseline-shift="sub" font-size="12">t+4</tspan></text>
+  </g>
+
+  <g stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 4">
+    <line x1="130" y1="110" x2="130" y2="154"/>
+    <line x1="270" y1="110" x2="270" y2="154"/>
+    <line x1="410" y1="110" x2="410" y2="154"/>
+    <line x1="550" y1="110" x2="550" y2="154"/>
+    <line x1="690" y1="110" x2="690" y2="154"/>
+  </g>
+
+  <!-- Time axis -->
+  <line x1="80" y1="165" x2="820" y2="165" stroke="#475569" stroke-width="2.5" marker-end="url(#arrowGray2)"/>
+  <g fill="#ffffff" stroke="#2563eb" stroke-width="3">
+    <circle cx="130" cy="165" r="7"/>
+    <circle cx="270" cy="165" r="7"/>
+    <circle cx="410" cy="165" r="7"/>
+    <circle cx="550" cy="165" r="7"/>
+    <circle cx="690" cy="165" r="7"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#64748b" text-anchor="middle">
+    <text x="130" y="195">t</text>
+    <text x="270" y="195">t+1</text>
+    <text x="410" y="195">t+2</text>
+    <text x="550" y="195">t+3</text>
+    <text x="690" y="195">t+4</text>
+    <text x="838" y="170">Time</text>
+  </g>
+
+  <text x="18" y="225" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#64748b">Weights in</text>
+  <text x="18" y="243" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#64748b">the return</text>
+
+  <!-- Weight bars -->
+  <g fill="#2563eb">
+    <rect x="111" y="200" width="38" height="100" rx="6" opacity="1"/>
+    <rect x="251" y="219" width="38" height="81" rx="6" opacity="0.85"/>
+    <rect x="391" y="234" width="38" height="66" rx="6" opacity="0.7"/>
+    <rect x="531" y="247" width="38" height="53" rx="6" opacity="0.55"/>
+    <rect x="671" y="257" width="38" height="43" rx="6" opacity="0.4"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#1e3a8a" text-anchor="middle">
+    <text x="130" y="325">×1</text>
+    <text x="270" y="325">×γ</text>
+    <text x="410" y="325">×γ<tspan baseline-shift="super" font-size="12">2</tspan></text>
+    <text x="550" y="325">×γ<tspan baseline-shift="super" font-size="12">3</tspan></text>
+    <text x="690" y="325">×γ<tspan baseline-shift="super" font-size="12">4</tspan></text>
+  </g>
+  <text x="730" y="255" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#64748b">Farther → smaller weight</text>
+
+  <!-- Formula -->
+  <rect x="145" y="350" width="610" height="55" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="450" y="384" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1f2937">G<tspan baseline-shift="sub" font-size="14">t</tspan> = r<tspan baseline-shift="sub" font-size="14">t</tspan> + γ·r<tspan baseline-shift="sub" font-size="14">t+1</tspan> + γ<tspan baseline-shift="super" font-size="14">2</tspan>·r<tspan baseline-shift="sub" font-size="14">t+2</tspan> + …</text>
+</svg>

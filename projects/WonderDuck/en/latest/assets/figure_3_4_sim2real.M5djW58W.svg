@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" role="img" aria-label="Sim2Real: main sources of difference and domain randomization">
+  <rect width="900" height="430" fill="#ffffff"/>
+
+  <text x="450" y="38" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#64748b">The same policy can produce completely different results in two worlds</text>
+
+  <!-- Simulation world -->
+  <rect x="40" y="55" width="250" height="250" rx="16" fill="#e8f0fe" stroke="#2563eb" stroke-width="2"/>
+  <text x="165" y="88" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#1e3a8a">Simulation world</text>
+  <text x="165" y="110" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#64748b">Idealized, exact, repeatable</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155">
+    <circle cx="66" cy="137" r="4" fill="#2563eb"/>
+    <text x="80" y="142">Ground friction fixed</text>
+    <circle cx="66" cy="172" r="4" fill="#2563eb"/>
+    <text x="80" y="177">Mass and CoM exact</text>
+    <circle cx="66" cy="207" r="4" fill="#2563eb"/>
+    <text x="80" y="212">Motors respond instantly</text>
+    <circle cx="66" cy="242" r="4" fill="#2563eb"/>
+    <text x="80" y="247">No sensor noise</text>
+    <circle cx="66" cy="277" r="4" fill="#2563eb"/>
+    <text x="80" y="282">Almost no control delay</text>
+  </g>
+
+  <!-- Real world -->
+  <rect x="610" y="55" width="250" height="250" rx="16" fill="#fff4e5" stroke="#f98800" stroke-width="2"/>
+  <text x="735" y="88" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#9a4a00">Real world</text>
+  <text x="735" y="110" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#64748b">Complex, varying, not repeatable</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155">
+    <circle cx="636" cy="137" r="4" fill="#f98800"/>
+    <text x="650" y="142">Ground varies</text>
+    <circle cx="636" cy="172" r="4" fill="#f98800"/>
+    <text x="650" y="177">Assembly deviations</text>
+    <circle cx="636" cy="207" r="4" fill="#f98800"/>
+    <text x="650" y="212">Motor response delays</text>
+    <circle cx="636" cy="242" r="4" fill="#f98800"/>
+    <text x="650" y="247">Sensor noise and drift</text>
+    <circle cx="636" cy="277" r="4" fill="#f98800"/>
+    <text x="650" y="282">Comm and control delays</text>
+  </g>
+
+  <!-- Sources of difference -->
+  <text x="450" y="78" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#b91c1c">Sources of difference</text>
+  <g stroke="#e2e8f0" stroke-width="1.5" stroke-dasharray="4 4">
+    <line x1="292" y1="112" x2="328" y2="112"/>
+    <line x1="572" y1="112" x2="608" y2="112"/>
+    <line x1="292" y1="157" x2="328" y2="157"/>
+    <line x1="572" y1="157" x2="608" y2="157"/>
+    <line x1="292" y1="202" x2="328" y2="202"/>
+    <line x1="572" y1="202" x2="608" y2="202"/>
+    <line x1="292" y1="247" x2="328" y2="247"/>
+    <line x1="572" y1="247" x2="608" y2="247"/>
+    <line x1="292" y1="292" x2="328" y2="292"/>
+    <line x1="572" y1="292" x2="608" y2="292"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#991b1b" text-anchor="middle">
+    <rect x="330" y="95" width="240" height="34" rx="17" fill="#fdecec" stroke="#fca5a5" stroke-width="1.2"/>
+    <text x="450" y="117">Different ground friction</text>
+    <rect x="330" y="140" width="240" height="34" rx="17" fill="#fdecec" stroke="#fca5a5" stroke-width="1.2"/>
+    <text x="450" y="162">Different mass and CoM</text>
+    <rect x="330" y="185" width="240" height="34" rx="17" fill="#fdecec" stroke="#fca5a5" stroke-width="1.2"/>
+    <text x="450" y="207">Different motor response</text>
+    <rect x="330" y="230" width="240" height="34" rx="17" fill="#fdecec" stroke="#fca5a5" stroke-width="1.2"/>
+    <text x="450" y="252">Different sensor noise</text>
+    <rect x="330" y="275" width="240" height="34" rx="17" fill="#fdecec" stroke="#fca5a5" stroke-width="1.2"/>
+    <text x="450" y="297">Different control delay</text>
+  </g>
+
+  <!-- Domain randomization at the bottom -->
+  <rect x="40" y="335" width="820" height="64" rx="14" fill="#e8f7f0" stroke="#0f9d76" stroke-width="2"/>
+  <text x="62" y="363" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#065f46">Domain randomization</text>
+  <text x="62" y="386" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155">Randomize them during training so the policy adapts to "many worlds" instead of memorizing one.</text>
+</svg>
